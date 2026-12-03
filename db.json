@@ -1,0 +1,356 @@
+{
+  "plants": [
+    {
+      "id": 4,
+      "plantName": "Monstera Deliciosa",
+      "type": "indoor",
+      "price": "15",
+      "description": "A tropical indoor plant with large split green leaves, displayed in a decorative pot. Its dramatic foliage adds a bold architectural presence to any room. Easy to care for in bright indirect light, it thrives with moderate watering and occasional misting. The iconic leaf fenestrations make it a statement piece for modern interiors.",
+      "image": "https://images.pexels.com/photos/20770485/pexels-photo-20770485.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 5,
+      "plantName": "Peace Lily",
+      "type": "indoor",
+      "price": "10",
+      "description": "An elegant indoor plant with glossy leaves and beautiful white flowers. It prefers moderate indirect light and consistently moist soil. The white spathes bloom periodically throughout the year, bringing a calm elegance to indoor spaces. It is also known for its ability to thrive in lower light conditions.",
+      "image": "https://images.pexels.com/photos/7862172/pexels-photo-7862172.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 6,
+      "plantName": "Spider Plant",
+      "type": "indoor",
+      "price": "8",
+      "description": "A popular houseplant with long arching green and white leaves. It produces small plantlets on runners that can be easily propagated. Thrives in bright indirect light and is forgiving of occasional neglect. Its cascading form looks beautiful in hanging baskets, adding a soft, natural texture to any space.",
+      "image": "https://images.pexels.com/photos/17665057/pexels-photo-17665057.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 7,
+      "plantName": "Areca Palm",
+      "type": "indoor",
+      "price": "18",
+      "description": "A tropical palm with soft feathery green leaves, ideal for indoor decoration. It requires bright filtered light and regular watering to keep its fronds lush. Its graceful arching habit adds a resort-like feel to living rooms and offices. The airy foliage creates a soft, natural screen that enhances minimalist interiors.",
+      "image": "https://images.pexels.com/photos/29414867/pexels-photo-29414867.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 8,
+      "plantName": "Rubber Plant",
+      "type": "indoor",
+      "price": "14",
+      "description": "A decorative plant with thick glossy dark green leaves. It grows well in medium to bright indirect light and prefers soil that dries slightly between waterings. Its upright form and rich foliage make it a striking floor plant. The deep burgundy tones of some varieties add warmth and depth to minimalist rooms.",
+      "image": "https://images.pexels.com/photos/28498143/pexels-photo-28498143.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 9,
+      "plantName": "Boston Fern",
+      "type": "indoor",
+      "price": "11",
+      "description": "A lush fern with delicate arching green fronds. It prefers high humidity and consistently moist soil, making it well suited to bathrooms or kitchens with natural light. Regular misting helps maintain its full, soft appearance. Its feathery texture contrasts beautifully with clean-lined pots and minimalist furniture.",
+      "image": "https://images.pexels.com/photos/3401172/pexels-photo-3401172.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 10,
+      "plantName": "ZZ Plant",
+      "type": "indoor",
+      "price": "16",
+      "description": "A low-maintenance plant with shiny oval leaves. It stores water in its rhizomes, allowing it to endure dry spells with ease. It tolerates lower light levels and is an excellent choice for offices and shaded corners. Its waxy, deep green foliage brings a polished, modern look to any room.",
+      "image": "https://images.pexels.com/photos/9756154/pexels-photo-9756154.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 11,
+      "plantName": "Calathea",
+      "type": "indoor",
+      "price": "13",
+      "description": "A tropical houseplant known for its patterned decorative leaves. It requires indirect light and consistent moisture without waterlogging. The striking leaf markings make it a favorite among collectors of foliage plants. Its intricate patterns add a touch of artistry to any plant collection.",
+      "image": "https://images.pexels.com/photos/19961400/pexels-photo-19961400.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 12,
+      "plantName": "Croton",
+      "type": "outdoor",
+      "price": "9",
+      "description": "A colorful foliage plant with red, yellow, orange and green leaves. It thrives in warm, sunny positions and well-draining soil. The vibrant leaf coloration intensifies with adequate sunlight exposure. Its bold, multicolored leaves bring a tropical energy to outdoor patios and gardens.",
+      "image": "https://images.pexels.com/photos/8936386/pexels-photo-8936386.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 14,
+      "plantName": "Bougainvillea",
+      "type": "outdoor",
+      "price": "14",
+      "description": "A climbing ornamental plant with bright colorful bracts. It loves heat and full sun, and blooms most profusely when slightly root-bound. It can be trained on trellises, walls, or left to spill from large containers. Its papery bracts create a dramatic splash of color on patios and balconies.",
+      "image": "https://images.pexels.com/photos/26617936/pexels-photo-26617936.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 15,
+      "plantName": "Bamboo",
+      "type": "outdoor",
+      "price": "18",
+      "description": "A fast-growing plant with tall green stems and narrow leaves. It prefers consistent moisture and can be grown in containers to control its spread. The vertical stems create a natural screen or focal point on patios. Its clean lines and minimalist aesthetic make it a popular choice for modern outdoor spaces.",
+      "image": "https://images.pexels.com/photos/8951850/pexels-photo-8951850.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 16,
+      "plantName": "Ixora",
+      "type": "outdoor",
+      "price": "8",
+      "description": "A tropical shrub with clusters of small bright flowers. It blooms best in full sun and well-drained soil. Regular deadheading encourages continued flowering throughout the warm season. Its compact growth and vivid flower clusters make it an excellent choice for container gardens.",
+      "image": "https://images.pexels.com/photos/11466476/pexels-photo-11466476.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 17,
+      "plantName": "Jasmine",
+      "type": "outdoor",
+      "price": "10",
+      "description": "A fragrant flowering shrub with delicate white blossoms. It thrives in sunny positions with support for climbing. The evening fragrance and star-shaped flowers make it a classic choice for patios and gardens. Its delicate vines and intoxicating scent create a romantic atmosphere.",
+      "image": "https://images.pexels.com/photos/26617936/pexels-photo-26617936.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "plantName": "Aloe Vera",
+      "type": "outdoor",
+      "price": "6",
+      "description": "A drought-tolerant plant with thick fleshy leaves, suitable for outdoor containers. It requires bright light and infrequent watering, allowing the soil to dry completely between sessions. The gel inside the leaves is traditionally used for skin care. Its sculptural, spiky form adds a modern touch to sunny spots.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxR9AzcdVNFtgoRkUBf9V_NCSWJDlOQt3kSlx9JqmRTVzwGpKcr5mQk7tQ&s=10",
+      "id": 18
+    },
+    {
+      "id": 19,
+      "plantName": "Golden Duranta",
+      "type": "outdoor",
+      "price": "11",
+      "description": "An ornamental shrub with bright golden foliage. It responds well to pruning and can be shaped into hedges or standards. The luminous leaf color provides contrast in mixed borders and container displays. Its cheerful golden leaves brighten up any outdoor space with minimal effort.",
+      "image": "https://images.pexels.com/photos/20383553/pexels-photo-20383553.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 20,
+      "plantName": "Moringa",
+      "type": "outdoor",
+      "price": "7",
+      "description": "A fast-growing tree with delicate leaves and edible pods. It thrives in full sun and tolerates poor soil. The leaves and pods are nutritious and commonly used in traditional cooking. Its airy, feathery foliage creates a light, dappled shade that is perfect for patios.",
+      "image": "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 21,
+      "plantName": "Ficus Tree",
+      "type": "outdoor",
+      "price": "20",
+      "description": "A leafy ornamental tree suitable for patios, balconies and garden spaces. It prefers bright light and moderate watering. With its dense canopy and glossy leaves, it provides a touch of formal greenery to outdoor living areas. Its elegant shape works well as a standalone specimen or in a minimalist planter.",
+      "image": "https://images.pexels.com/photos/14534684/pexels-photo-14534684.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "plantName": "Echeveria",
+      "type": "succulents",
+      "price": "6",
+      "description": "A compact succulent with attractive symmetrical rosette leaves. It requires bright light and well-draining soil to prevent rot. The neat rosette form makes it a popular choice for small pots and succulent arrangements. Its geometric shape is a natural fit for minimalist decor.",
+      "image": "https://media.diy.com/is/image/KingfisherDigital/mixed-echeveria-succulent-5-5cm-pot~5061029023710_01c_MP?$MOB_PREV$&$width=600&$height=600",
+      "id": 22
+    },
+    {
+      "id": 23,
+      "plantName": "Jade Plant",
+      "type": "succulents",
+      "price": "8",
+      "description": "A popular succulent with thick oval green leaves. It can develop a tree-like trunk with age and prefers bright light with infrequent watering. The fleshy leaves store water, making it highly drought tolerant. Its bonsai-like appearance adds a sculptural element to any space.",
+      "image": "https://images.pexels.com/photos/13711537/pexels-photo-13711537.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 25,
+      "plantName": "Zebra Plant",
+      "type": "succulents",
+      "price": "8",
+      "description": "A compact succulent with striped white markings on its leaves. It prefers bright light and sparse watering. The horizontal bands resemble zebra stripes, making it an eye-catching addition to succulent collections. Its bold patterns stand out against simple, neutral backgrounds.",
+      "image": "https://images.pexels.com/photos/16446583/pexels-photo-16446583.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 26,
+      "plantName": "Panda Plant",
+      "type": "succulents",
+      "price": "10",
+      "description": "A fuzzy-leaved succulent with soft silvery foliage. The fine hairs help protect it from intense sun and reduce water loss. It thrives in bright light and requires minimal watering, making it low maintenance. Its soft, velvety texture and silvery hue add a delicate touch to desert-themed displays.",
+      "image": "https://images.pexels.com/photos/20383553/pexels-photo-20383553.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 27,
+      "plantName": "String of Pearls",
+      "type": "succulents",
+      "price": "12",
+      "description": "A trailing succulent with round bead-like green leaves. It needs bright light and very well-draining soil to prevent rot. The delicate stems look best in hanging planters where the beads can dangle freely. Its whimsical appearance makes it a conversation piece in any collection.",
+      "image": "https://images.pexels.com/photos/6045071/pexels-photo-6045071.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 28,
+      "plantName": "Moon Cactus",
+      "type": "succulents",
+      "price": "9",
+      "description": "A colorful grafted cactus with a bright rounded top. It requires bright light and careful watering to keep the graft union healthy. The vivid top contrasts with the green rootstock below. Its unusual form and vibrant colors make it a fun and modern desk companion.",
+      "image": "https://images.pexels.com/photos/3075988/pexels-photo-3075988.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 29,
+      "plantName": "Sedum",
+      "type": "succulents",
+      "price": "5",
+      "description": "A hardy succulent with fleshy leaves and spreading growth. It performs well in rock gardens and shallow containers. Many varieties change color with seasonal temperature shifts, adding interest to outdoor plantings. Its low-growing, carpet-like habit is perfect for ground cover in minimalist landscapes.",
+      "image": "https://images.pexels.com/photos/2417217/pexels-photo-2417217.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 30,
+      "plantName": "Agave",
+      "type": "succulents",
+      "price": "15",
+      "description": "A striking succulent with thick pointed leaves arranged in a rosette. It requires full sun and excellent drainage. Its bold architectural shape works well as a focal point in dry gardens or large containers. The geometric symmetry of its leaves is a hallmark of minimalist design.",
+      "image": "https://images.pexels.com/photos/97260/pexels-photo-97260.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 32,
+      "plantName": "Marigold",
+      "type": "flowering",
+      "price": "5",
+      "description": "A bright flowering plant with cheerful yellow and orange blooms. It grows quickly from seed and blooms reliably in sunny positions. Often planted alongside vegetables, it is valued for its pest-repelling properties. Its vivid colors and compact habit make it a cheerful addition to borders and pots.",
+      "image": "https://images.pexels.com/photos/26617936/pexels-photo-26617936.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 33,
+      "plantName": "Orchid",
+      "type": "flowering",
+      "price": "18",
+      "description": "An elegant flowering plant with distinctive delicate blooms. It requires bright filtered light and careful watering to avoid root rot. The long-lasting flowers make it a sophisticated choice for indoor display. Its graceful stems and exotic blooms bring a touch of luxury to modern homes.",
+      "image": "https://images.pexels.com/photos/26857128/pexels-photo-26857128.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 34,
+      "plantName": "Sunflower",
+      "type": "flowering",
+      "price": "8",
+      "description": "A tall flowering plant with large golden blooms. It needs full sun and plenty of space for its deep roots. The flower heads follow the sun during early growth, a phenomenon known as heliotropism. Its bold, cheerful flowers are a symbol of summer and positivity.",
+      "image": "https://images.pexels.com/photos/4944061/pexels-photo-4944061.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 35,
+      "plantName": "Petunia",
+      "type": "flowering",
+      "price": "6",
+      "description": "A colorful flowering plant suitable for pots and garden beds. It blooms continuously through the warm months with regular watering and deadheading. The trailing varieties are especially useful for baskets and window boxes. Its trumpet-shaped flowers come in a wide range of vibrant colors.",
+      "image": "https://images.pexels.com/photos/11466476/pexels-photo-11466476.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 36,
+      "plantName": "Dahlia",
+      "type": "flowering",
+      "price": "10",
+      "description": "A decorative flowering plant with full and colorful blooms. It prefers full sun and rich, well-drained soil. The tuberous roots can be lifted and stored over winter in colder climates. Its symmetrical, layered petals create a stunning geometric display in any garden.",
+      "image": "https://images.pexels.com/photos/26617936/pexels-photo-26617936.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 37,
+      "plantName": "Chrysanthemum",
+      "type": "flowering",
+      "price": "9",
+      "description": "A bushy flowering plant with dense, colorful blooms. It flowers naturally in autumn as days shorten, but can be encouraged to bloom at other times by controlling light exposure. Pinching early growth promotes a fuller shape. Its abundant blooms create a dense, colorful cushion of petals.",
+      "image": "https://images.pexels.com/photos/26857128/pexels-photo-26857128.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 38,
+      "plantName": "Zinnia",
+      "type": "flowering",
+      "price": "7",
+      "description": "A cheerful flowering plant with bright daisy-like blooms. It grows easily from seed and attracts butterflies and pollinators. Regular cutting of spent flowers encourages more blooms over a long season. Its bright, bold colors and long stems make it excellent for cut flower arrangements.",
+      "image": "https://images.pexels.com/photos/4944061/pexels-photo-4944061.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 39,
+      "plantName": "Gerbera Daisy",
+      "type": "flowering",
+      "price": "10",
+      "description": "A vibrant flowering plant with large daisy-shaped flowers. It prefers full sun and well-drained soil with consistent moisture. The bold blooms come in a wide range of warm colors and last well when cut. Its cheerful, open-faced flowers are a classic symbol of happiness.",
+      "image": "https://images.pexels.com/photos/11466476/pexels-photo-11466476.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 40,
+      "plantName": "Kalanchoe",
+      "type": "flowering",
+      "price": "9",
+      "description": "A compact flowering succulent with clusters of colorful blooms. It requires bright light and minimal watering. The thick leaves store water, while the long-lasting flower clusters brighten indoor spaces during cooler months. Its low-maintenance nature and vibrant blooms make it a popular gift plant.",
+      "image": "https://cdn.shopify.com/s/files/1/0552/5644/9180/files/6c57adaa-e019-411c-8dc9-ddbc389a41d5.png?v=1769228951"
+    },
+    {
+      "id": 41,
+      "plantName": "Anthurium",
+      "type": "indoor",
+      "price": "16",
+      "description": "A tropical indoor plant with glossy heart-shaped leaves and distinctive waxy red spathes. It prefers bright indirect light and high humidity. The long-lasting blooms add a vivid splash of color to shaded interiors. Its glossy foliage and sculptural flowers create a modern, tropical look.",
+      "image": "https://images.pexels.com/photos/34634762/pexels-photo-34634762.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 42,
+      "plantName": "Philodendron",
+      "type": "indoor",
+      "price": "13",
+      "description": "A versatile indoor plant with attractive lobed or heart-shaped leaves. It tolerates moderate light and average humidity. Many varieties are compact, while others produce dramatic split leaves as they mature. Its lush, trailing growth habit makes it perfect for shelves and hanging planters.",
+      "image": "https://images.pexels.com/photos/35289854/pexels-photo-35289854.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 43,
+      "plantName": "Nerve Plant",
+      "type": "indoor",
+      "price": "7",
+      "description": "A compact indoor plant with patterned leaves featuring contrasting veins. It prefers indirect light and consistently moist soil. The intricate leaf markings resemble a network of nerves, adding texture to small spaces. Its petite size makes it ideal for terrariums and desk displays.",
+      "image": "https://images.pexels.com/photos/22610803/pexels-photo-22610803.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 44,
+      "plantName": "Bird of Paradise",
+      "type": "indoor",
+      "price": "22",
+      "description": "A large tropical plant with bold paddle-shaped leaves and dramatic orange and blue flowers when mature. It requires bright light and ample space to thrive. The architectural foliage makes a strong statement in any room. Its large, sculptural leaves create a tropical, resort-like atmosphere.",
+      "image": "https://images.pexels.com/photos/20770485/pexels-photo-20770485.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 45,
+      "plantName": "Olea Europaea",
+      "type": "outdoor",
+      "price": "25",
+      "description": "A Mediterranean tree with silvery green leaves and a gnarled trunk. It requires full sun and excellent drainage. When grown in a pot, it can be kept compact and shaped through regular pruning. Its silvery foliage and ancient-looking bark add a timeless, minimalist aesthetic to patios.",
+      "image": "https://images.pexels.com/photos/14534684/pexels-photo-14534684.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 46,
+      "plantName": "Lavender",
+      "type": "outdoor",
+      "price": "8",
+      "description": "A fragrant herb with spikes of purple flowers and silvery foliage. It needs full sun and well-drained, lean soil. The scent is prized in gardens and for cutting, and the flowers attract pollinators. Its compact, bushy form and fragrant purple blooms are perfect for bordering paths.",
+      "image": "https://images.pexels.com/photos/11466476/pexels-photo-11466476.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 47,
+      "plantName": "Rosemary",
+      "type": "outdoor",
+      "price": "9",
+      "description": "A woody herb with needle-like leaves and a distinctive resinous fragrance. It thrives in sunny, dry conditions and well-draining soil. It can be clipped into topiary shapes or left to sprawl naturally. Its evergreen foliage and culinary uses make it a practical and attractive garden addition.",
+      "image": "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 48,
+      "plantName": "Hydrangea",
+      "type": "outdoor",
+      "price": "15",
+      "description": "A flowering shrub with large rounded clusters of blooms. It prefers partial shade and moist, rich soil. In many varieties, flower color shifts between pink and blue depending on soil pH. Its voluminous blooms create a soft, romantic focal point in shaded garden beds.",
+      "image": "https://images.pexels.com/photos/4944061/pexels-photo-4944061.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 49,
+      "plantName": "Peony",
+      "type": "flowering",
+      "price": "14",
+      "description": "A classic flowering plant with large, lush blooms in spring. It requires full sun and cold winters to set buds. The heavy flowers may need staking, and the plants can live for decades in the garden. Its abundant, layered petals create a luxurious, romantic display.",
+      "image": "https://images.pexels.com/photos/26617936/pexels-photo-26617936.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": 50,
+      "plantName": "Tulip",
+      "type": "flowering",
+      "price": "6",
+      "description": "A spring-flowering bulb with cup-shaped blooms in a wide range of colors. It requires a period of cold dormancy to flower reliably. Planted in containers or borders, tulips provide a vivid seasonal display. Their simple, elegant form and bright colors signal the arrival of spring.",
+      "image": "https://images.pexels.com/photos/26857128/pexels-photo-26857128.jpeg?auto=compress&cs=tinysrgb&w=800"
+    }
+  ]
+}
