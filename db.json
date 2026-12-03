@@ -26,7 +26,7 @@
     },
     {
       "plantName": "Areca Palm",
-      "type": "indoor",
+      "type": "palms",
       "price": "18",
       "description": "A tropical palm with soft feathery green leaves, ideal for indoor decoration. It requires bright filtered light and regular watering to keep its fronds lush. Its graceful arching habit adds a resort-like feel to living rooms and offices. The airy foliage creates a soft, natural screen that enhances minimalist interiors.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQClBN_fTOc6KOz2MsnAmSolTseLHy5BnH6etvLjYI8TJ_P9JTSxr7Ze8A&s=10",
@@ -43,7 +43,7 @@
     {
       "id": 9,
       "plantName": "Boston Fern",
-      "type": "indoor",
+      "type": "ferns",
       "price": "11",
       "description": "A lush fern with delicate arching green fronds. It prefers high humidity and consistently moist soil, making it well suited to bathrooms or kitchens with natural light. Regular misting helps maintain its full, soft appearance. Its feathery texture contrasts beautifully with clean-lined pots and minimalist furniture.",
       "image": "https://images.pexels.com/photos/3401172/pexels-photo-3401172.jpeg?auto=compress&cs=tinysrgb&w=800"
@@ -74,7 +74,7 @@
     },
     {
       "plantName": "Bougainvillea",
-      "type": "outdoor",
+      "type": "climbers",
       "price": "14",
       "description": "A climbing ornamental plant with bright colorful bracts. It loves heat and full sun, and blooms most profusely when slightly root-bound. It can be trained on trellises, walls, or left to spill from large containers. Its papery bracts create a dramatic splash of color on patios and balconies.",
       "image": "https://nurserylive.com/cdn/shop/products/nurserylive-bougainvillea-orange-plant.jpg?v=1634214794&width=800",
@@ -82,7 +82,7 @@
     },
     {
       "plantName": "Bamboo",
-      "type": "outdoor",
+      "type": "bamboo",
       "price": "18",
       "description": "A fast-growing plant with tall green stems and narrow leaves. It prefers consistent moisture and can be grown in containers to control its spread. The vertical stems create a natural screen or focal point on patios. Its clean lines and minimalist aesthetic make it a popular choice for modern outdoor spaces.",
       "image": "https://gardenerspath.com/wp-content/uploads/2025/12/How-to-Grow-Lucky-Bamboo-Feature.jpg",
@@ -90,7 +90,7 @@
     },
     {
       "plantName": "Ixora",
-      "type": "outdoor",
+      "type": "shrubs",
       "price": "8",
       "description": "A tropical shrub with clusters of small bright flowers. It blooms best in full sun and well-drained soil. Regular deadheading encourages continued flowering throughout the warm season. Its compact growth and vivid flower clusters make it an excellent choice for container gardens.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsS7jeDiQgx3v0Cpnfe3GzmYPjnKjtk3LlIxOApncV6sDCXE0Qk9_wwo8&s=10",
@@ -114,7 +114,7 @@
     },
     {
       "plantName": "Golden Duranta",
-      "type": "outdoor",
+      "type": "shrubs",
       "price": "11",
       "description": "An ornamental shrub with bright golden foliage. It responds well to pruning and can be shaped into hedges or standards. The luminous leaf color provides contrast in mixed borders and container displays. Its cheerful golden leaves brighten up any outdoor space with minimal effort.",
       "image": "https://santhionlineplants.com/cdn/shop/files/VariegatedDurantaPotPlant.webp?v=1756899534",
@@ -122,7 +122,7 @@
     },
     {
       "plantName": "Moringa",
-      "type": "outdoor",
+      "type": "trees",
       "price": "7",
       "description": "A fast-growing tree with delicate leaves and edible pods. It thrives in full sun and tolerates poor soil. The leaves and pods are nutritious and commonly used in traditional cooking. Its airy, feathery foliage creates a light, dappled shade that is perfect for patios.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hqOZByZHQMffbDVhjT24zxaPDbcqn2qFgYJzU54z2D1w-gYZE5WQh1_BFvPU4Jj9RlD8uDsJ-sGPBPXzPa5RaCsjSIn-OmlBPbIzaOuR&s=10",
@@ -130,7 +130,7 @@
     },
     {
       "plantName": "Ficus Tree",
-      "type": "outdoor",
+      "type": "trees",
       "price": "20",
       "description": "A leafy ornamental tree suitable for patios, balconies and garden spaces. It prefers bright light and moderate watering. With its dense canopy and glossy leaves, it provides a touch of formal greenery to outdoor living areas. Its elegant shape works well as a standalone specimen or in a minimalist planter.",
       "image": "https://gardenerspath.com/wp-content/uploads/2023/12/Rubber-Plant-Growing-in-a-Pot.jpg",
@@ -178,7 +178,7 @@
     },
     {
       "plantName": "Moon Cactus",
-      "type": "succulents",
+      "type": "cacti",
       "price": "9",
       "description": "A colorful grafted cactus with a bright rounded top. It requires bright light and careful watering to keep the graft union healthy. The vivid top contrasts with the green rootstock below. Its unusual form and vibrant colors make it a fun and modern desk companion.",
       "image": "https://www.thespruce.com/thmb/j1YYMn0EFRA4vn0wlpC--m-bB0k=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1059x0:1061x2)/GettyImages-1182565177-2510fa0f1ae84466bae8b57adfce654c.jpg",
@@ -210,7 +210,7 @@
     },
     {
       "plantName": "Orchid",
-      "type": "flowering",
+      "type": "orchids",
       "price": "18",
       "description": "An elegant flowering plant with distinctive delicate blooms. It requires bright filtered light and careful watering to avoid root rot. The long-lasting flowers make it a sophisticated choice for indoor display. Its graceful stems and exotic blooms bring a touch of luxury to modern homes.",
       "image": "https://static.vecteezy.com/system/resources/thumbnails/067/299/912/small/beautiful-white-orchid-plant-in-a-gray-ceramic-pot-photo.jpg",
@@ -266,7 +266,7 @@
     },
     {
       "plantName": "Kalanchoe",
-      "type": "flowering",
+      "type": "succulents",
       "price": "9",
       "description": "A compact flowering succulent with clusters of colorful blooms. It requires bright light and minimal watering. The thick leaves store water, while the long-lasting flower clusters brighten indoor spaces during cooler months. Its low-maintenance nature and vibrant blooms make it a popular gift plant.",
       "image": "https://content.jdmagicbox.com/quickquotes/listicle/listicle_1762420166746_j3mbw_1000x630.jpg?impolicy=queryparam&im=Resize=(847,400),aspect=fit&q=75",
@@ -306,7 +306,7 @@
     },
     {
       "plantName": "Olea Europaea",
-      "type": "outdoor",
+      "type": "trees",
       "price": "25",
       "description": "A Mediterranean tree with silvery green leaves and a gnarled trunk. It requires full sun and excellent drainage. When grown in a pot, it can be kept compact and shaped through regular pruning. Its silvery foliage and ancient-looking bark add a timeless, minimalist aesthetic to patios.",
       "image": "https://www.plantsolve.com/assets/images/olive-tree.webp",
@@ -314,7 +314,7 @@
     },
     {
       "plantName": "Lavender",
-      "type": "outdoor",
+      "type": "aromatic",
       "price": "8",
       "description": "A fragrant herb with spikes of purple flowers and silvery foliage. It needs full sun and well-drained, lean soil. The scent is prized in gardens and for cutting, and the flowers attract pollinators. Its compact, bushy form and fragrant purple blooms are perfect for bordering paths.",
       "image": "https://static.vecteezy.com/system/resources/thumbnails/029/865/927/small/of-lavender-flower-in-pot-isolated-on-white-background-generative-ai-photo.jpg",
@@ -322,7 +322,7 @@
     },
     {
       "plantName": "Rosemary",
-      "type": "outdoor",
+      "type": "herbs",
       "price": "9",
       "description": "A woody herb with needle-like leaves and a distinctive resinous fragrance. It thrives in sunny, dry conditions and well-draining soil. It can be clipped into topiary shapes or left to sprawl naturally. Its evergreen foliage and culinary uses make it a practical and attractive garden addition.",
       "image": "https://m.media-amazon.com/images/I/71yk086ME9L.jpg",
@@ -330,7 +330,7 @@
     },
     {
       "plantName": "Hydrangea",
-      "type": "outdoor",
+      "type": "shrubs",
       "price": "15",
       "description": "A flowering shrub with large rounded clusters of blooms. It prefers partial shade and moist, rich soil. In many varieties, flower color shifts between pink and blue depending on soil pH. Its voluminous blooms create a soft, romantic focal point in shaded garden beds.",
       "image": "https://www.realsimple.com/thmb/FiMfNV8hUSLxRq7YRayjYAgH30w=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/hydrangeas-in-pot-GettyImages-155971969-a699059c042e4a64ac0a03e6e50fd291.jpg",
@@ -346,7 +346,7 @@
     },
     {
       "plantName": "Tulip",
-      "type": "flowering",
+      "type": "bulbs",
       "price": "6",
       "description": "A spring-flowering bulb with cup-shaped blooms in a wide range of colors. It requires a period of cold dormancy to flower reliably. Planted in containers or borders, tulips provide a vivid seasonal display. Their simple, elegant form and bright colors signal the arrival of spring.",
       "image": "https://thumbs.dreamstime.com/b/beautiful-pink-tulip-flowers-bouquet-green-pot-69458507.jpg",
@@ -354,31 +354,135 @@
     }
   ],
   "types": [
-    { "id": 1, "name": "all plants", "text": "" },
-    { "id": 2, "name": "indoor", "text": "indoor" },
-    { "id": 3, "name": "outdoor", "text": "outdoor" },
-    { "id": 4, "name": "succulents", "text": "succulents" },
-    { "id": 5, "name": "flowering", "text": "flowering" },
-    { "id": 6, "name": "cacti", "text": "cacti" },
-    { "id": 7, "name": "herbs", "text": "herbs" },
-    { "id": 8, "name": "ferns", "text": "ferns" },
-    { "id": 9, "name": "palms", "text": "palms" },
-    { "id": 10, "name": "trees", "text": "trees" },
-    { "id": 11, "name": "shrubs", "text": "shrubs" },
-    { "id": 12, "name": "climbers", "text": "climbers" },
-    { "id": 13, "name": "creepers", "text": "creepers" },
-    { "id": 14, "name": "orchids", "text": "orchids" },
-    { "id": 15, "name": "bonsai", "text": "bonsai" },
-    { "id": 16, "name": "bamboo", "text": "bamboo" },
-    { "id": 17, "name": "grasses", "text": "grasses" },
-    { "id": 18, "name": "bulbs", "text": "bulbs" },
-    { "id": 19, "name": "mosses", "text": "mosses" },
-    { "id": 20, "name": "aquatic", "text": "aquatic" },
-    { "id": 21, "name": "carnivorous", "text": "carnivorous" },
-    { "id": 22, "name": "fruit plants", "text": "fruit plants" },
-    { "id": 23, "name": "vegetables", "text": "vegetables" },
-    { "id": 24, "name": "medicinal", "text": "medicinal" },
-    { "id": 25, "name": "aromatic", "text": "aromatic" },
-    { "id": 26, "name": "foliage", "text": "foliage" }
+    {
+      "id": 1,
+      "name": "all plants",
+      "text": ""
+    },
+    {
+      "id": 2,
+      "name": "indoor",
+      "text": "indoor"
+    },
+    {
+      "id": 3,
+      "name": "outdoor",
+      "text": "outdoor"
+    },
+    {
+      "id": 4,
+      "name": "succulents",
+      "text": "succulents"
+    },
+    {
+      "id": 5,
+      "name": "flowering",
+      "text": "flowering"
+    },
+    {
+      "id": 6,
+      "name": "cacti",
+      "text": "cacti"
+    },
+    {
+      "id": 7,
+      "name": "herbs",
+      "text": "herbs"
+    },
+    {
+      "id": 8,
+      "name": "ferns",
+      "text": "ferns"
+    },
+    {
+      "id": 9,
+      "name": "palms",
+      "text": "palms"
+    },
+    {
+      "id": 10,
+      "name": "trees",
+      "text": "trees"
+    },
+    {
+      "id": 11,
+      "name": "shrubs",
+      "text": "shrubs"
+    },
+    {
+      "id": 12,
+      "name": "climbers",
+      "text": "climbers"
+    },
+    {
+      "id": 13,
+      "name": "creepers",
+      "text": "creepers"
+    },
+    {
+      "id": 14,
+      "name": "orchids",
+      "text": "orchids"
+    },
+    {
+      "id": 15,
+      "name": "bonsai",
+      "text": "bonsai"
+    },
+    {
+      "id": 16,
+      "name": "bamboo",
+      "text": "bamboo"
+    },
+    {
+      "id": 17,
+      "name": "grasses",
+      "text": "grasses"
+    },
+    {
+      "id": 18,
+      "name": "bulbs",
+      "text": "bulbs"
+    },
+    {
+      "id": 19,
+      "name": "mosses",
+      "text": "mosses"
+    },
+    {
+      "id": 20,
+      "name": "aquatic",
+      "text": "aquatic"
+    },
+    {
+      "id": 21,
+      "name": "carnivorous",
+      "text": "carnivorous"
+    },
+    {
+      "id": 22,
+      "name": "fruit plants",
+      "text": "fruit plants"
+    },
+    {
+      "id": 23,
+      "name": "vegetables",
+      "text": "vegetables"
+    },
+    {
+      "id": 24,
+      "name": "medicinal",
+      "text": "medicinal"
+    },
+    {
+      "id": 25,
+      "name": "aromatic",
+      "text": "aromatic"
+    },
+    {
+      "id": 26,
+      "name": "foliage",
+      "text": "foliage"
+    }
   ]
 }
